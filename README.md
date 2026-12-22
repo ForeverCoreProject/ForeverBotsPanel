@@ -1,7 +1,7 @@
 # ForeverBotsPanel
 
 A movable bot orders panel in 12 languages (`/fbp`). A World of Warcraft addon for the WoW Forever client (interface 16001), installed and
-updated by the TrinityForeverCore launcher's Addons tab.
+updated by the ForeverCoreProject launcher's Addons tab.
 
 - **Folders:** `ForeverBotsPanel`, which go in the game's `Interface/AddOns`.
 - **By:** Tempritscher.
